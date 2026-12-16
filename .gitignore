@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Logs & OS temp files
+*.log
+.DS_Store
+Thumbs.db
+
+# Báo cáo Word & file tạm của Word
+*.docx
+~$*.docx
+
+# Thư mục tài liệu/hướng dẫn nội bộ
+docsAI/
