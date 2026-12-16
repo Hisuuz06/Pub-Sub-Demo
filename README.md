@@ -2,6 +2,8 @@
 
 Dự án cài đặt bài tập với **4 chương trình nhỏ** sử dụng **Python** và **RabbitMQ** (`pika`).
 
+> **Báo cáo trả lời 5 câu hỏi (kèm ảnh chụp màn hình bằng chứng)**: xem tại file **[TraLoi.pdf](./TraLoi.pdf)**.
+
 ## 1. Cấu trúc 4 chương trình
 
 | STT | File | Vai trò | Chức năng chính |
@@ -82,3 +84,6 @@ python dang_ky.py --sv SV001 --mon INT101 --tc 3 --id TB-12345678
 
 ---
 
+## 4. Trả lời 5 câu hỏi
+
+Phần trả lời ngắn gọn kèm ảnh chụp màn hình minh chứng cho cả 5 câu hỏi của bài tập được trình bày đầy đủ trong file **[TraLoi.pdf](./TraLoi.pdf)**.
